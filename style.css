@@ -2,11 +2,11 @@ body {
     font-family: Arial, sans-serif;
     max-width: 700px;
     margin: 0 auto;
-    background-color: #f3eeee;
+    background-color: #fffbfb;
     color:#151414;
 }
 header {
-    background-color: #6d1feb;
+    background-color: #ff0000;
     color: rgb(27, 23, 23);
     padding: 20px;
     border-radius: 8px;
@@ -14,5 +14,5 @@ header {
 footer {
     margin-top: 30px;
     text-align: center;
-    color: #666;
+    color: #ba3232;
 }
