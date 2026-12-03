@@ -1,0 +1,18 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: #f4f6f8;
+    color:#ffffff;
+}
+header {
+    background-color: #6d1feb;
+    color: rgb(27, 23, 23);
+    padding: 20px;
+    border-radius: 8px;
+}
+footer {
+    margin-top: 30px;
+    text-align: center;
+    color: #666;
+}
